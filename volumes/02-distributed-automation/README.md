@@ -92,4 +92,4 @@ when host 7 of 12 went down mid-run.
 
 ---
 
-Part of [The Code Craft AI Books](../../README.md).
+Part of [Code Craft AI - Python Package Reference Volumes](../../README.md).

@@ -54,4 +54,4 @@ test is no longer a single Python process.
 
 ---
 
-Part of [The Code Craft AI Books](../../README.md).
+Part of [Code Craft AI - Python Package Reference Volumes](../../README.md).

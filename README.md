@@ -1,4 +1,4 @@
-# The Code Craft AI Books
+# Code Craft AI - Python Package Reference Volumes
 
 A series of nine volumes and an appendix on building durable automation software in Python, drawn from the `codecraftai-*` packages.  The
 series teaches a discipline (debuggability, explicitness, contracts that cut across packages) that works whether or not you keep using
